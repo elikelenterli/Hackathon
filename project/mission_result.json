@@ -1,0 +1,17 @@
+{
+  "team": "AQQ",
+  "valid": 1400,
+  "removed": 100,
+  "action_ids": [
+    "A1",
+    "A3",
+    "A5",
+    "A6"
+  ],
+  "energy_remaining": 1500.0,
+  "energy_percent": 30.0,
+  "consumption": 120.0,
+  "hours_remaining": 12.5,
+  "colony_hours": 12.5,
+  "mission_status": "STABILIZED"
+}

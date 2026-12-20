@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<title>Missiya Hesabatı</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #0f172a; color: #e2e8f0; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+    .card { background: #1e293b; padding: 14px; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 20px; background: #1e293b; }
+    th, td { border: 1px solid #334155; padding: 8px; text-align: left; }
+    th { background: #334155; }
+    </style>
+</head>
+<body>
+<h1>Koloniya Missiyası — Yekun Hesabat</h1>
+<p>Komanda: AQQ · Status: <b>STABILIZED</b></p>
+<div class="cards"><div class="card"><div>Əhali</div><b>240</b></div><div class="card"><div>Ən tez tükənən</div><b>energy</b></div><div class="card"><div>Energy (əvvəl, saat)</div><b>6.67</b></div><div class="card"><div>Koloniya (sonra, saat)</div><b>12.50</b></div></div>
+<h2>1. Data keyfiyyəti</h2>
+<p>Ümumi sətir: 1500 · Etibarlı: 1400 · Atılan: 100</p>
+<table><tr><th>Atılma səbəbi</th><th>Say</th></tr><tr><td>Tam təkrarlanan sətir</td><td>40</td></tr><tr><td>Etibarlı aralıqdan kənar dəyər</td><td>15</td></tr><tr><td>Oxunmayan tarix</td><td>10</td></tr><tr><td>Qeyri-ədədi dəyər</td><td>10</td></tr><tr><td>Naməlum sektor</td><td>10</td></tr><tr><td>Uyğun gəlməyən metric/vahid</td><td>5</td></tr><tr><td>7 sütundan fərqli sətir</td><td>5</td></tr><tr><td>Boş sətir</td><td>5</td></tr></table>
+<h2>2. Sensor analizi (sektor statistikası)</h2>
+<table><tr><th>Sektor</th><th>Metric</th><th>Vahid</th><th>Say</th><th>Min</th><th>Maks</th><th>Orta</th></tr><tr><td>OXY-02</td><td>oxygen</td><td>%</td><td>280</td><td>0.00</td><td>50.00</td><td>35.16</td></tr><tr><td>PWR-03</td><td>energy</td><td>%</td><td>280</td><td>0.00</td><td>36.00</td><td>22.93</td></tr><tr><td>H2O-04</td><td>water</td><td>%</td><td>280</td><td>0.00</td><td>69.00</td><td>53.78</td></tr><tr><td>AGR-05</td><td>food</td><td>%</td><td>280</td><td>0.00</td><td>83.00</td><td>66.95</td></tr><tr><td>HAB-01</td><td>temperature</td><td>C</td><td>280</td><td>10.20</td><td>34.00</td><td>22.51</td></tr></table>
+<h2>3. Resurs analizi və risklər</h2>
+<table><tr><th>Resurs</th><th>Sektor</th><th>Ehtiyat</th><th>Qalan saat</th><th>Risk</th></tr><tr><td>oxygen</td><td>OXY-02</td><td>38.00%</td><td>19.00</td><td>MONITOR</td></tr><tr><td>energy</td><td>PWR-03</td><td>24.00%</td><td>6.67</td><td>WARNING</td></tr><tr><td>water</td><td>H2O-04</td><td>57.00%</td><td>38.00</td><td>STABLE</td></tr><tr><td>food</td><td>AGR-05</td><td>71.00%</td><td>56.80</td><td>STABLE</td></tr></table>
+<h2>4. Seçilmiş tədbirlər (A1, A3, A5, A6)</h2>
+<table><tr><th>Kod</th><th>Tədbir</th><th>Əlavə kWh</th><th>Qənaət kWh/saat</th><th>Mənfi tərəf</th></tr><tr><td>A1</td><td>Tədqiqat laboratoriyasını dayandır</td><td>0.00</td><td>20.00</td><td>Elmi fəaliyyət dayanır</td></tr><tr><td>A3</td><td>İstixananı qənaət rejiminə keçir</td><td>0.00</td><td>15.00</td><td>Qida istehsalı azalır</td></tr><tr><td>A5</td><td>Ehtiyat batareyanı aktivləşdir</td><td>300.00</td><td>0.00</td><td>Ehtiyat batareya istifadə olunur</td></tr><tr><td>A6</td><td>Günəş panellərini bərpa et</td><td>0.00</td><td>25.00</td><td>Texniki müdaxilə tələb olunur</td></tr></table>
+<h2>5. Əvvəl / sonra</h2>
+<table><tr><th>Göstərici</th><th>Əvvəl</th><th>Sonra</th></tr><tr><td>Enerji ehtiyatı (kWh)</td><td>1200.00</td><td>1500.00</td></tr><tr><td>Enerji (%)</td><td>24.00</td><td>30.00</td></tr><tr><td>Xalis istehlak (kWh/saat)</td><td>180.00</td><td>120.00</td></tr><tr><td>Enerji müddəti (saat)</td><td>6.67</td><td>12.50</td></tr><tr><td>Koloniya müddəti (saat)</td><td>6.67</td><td>12.50</td></tr></table>
+<h2>6. Qərarın izahı</h2>
+<p>Ən az qalan saatı olan resurs energy (PWR-03) idi: 6.67 saat, risk WARNING.</p><p>Seçilmiş tədbirlərlə enerji 1500.00 kWh, istehlak 120.00 kWh/saat, enerji müddəti 12.50 saat olur.</p><p>Koloniya müddəti 12.50 saatdır; hədəf ≥ 10 saat, status STABILIZED.</p><p>Həyat təminatı sistemləri söndürülmür; mənfi tərəflər yuxarıdakı cədvəldə göstərilib.</p>
+</body>
+</html>
